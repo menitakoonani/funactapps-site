@@ -163,6 +163,8 @@ section { padding: 72px 0; }
 .cta-card p { margin: 0; color: #DDD6FF; font-size: 18px; }
 .cta-card img { width: 180px; margin: -8px 0; border-radius: 50%; background: var(--art-bg); padding: 12px; }
 .cta-card .pill { background: #fff; color: var(--primary-pressed) !important; margin-top: 20px; }
+.cta-card .cta-small { margin-top: 14px; font-size: 15px; color: #DDD6FF; }
+.cta-card .cta-small a { color: #fff; }
 
 /* Text pages (privacy, delete account) */
 .doc { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
